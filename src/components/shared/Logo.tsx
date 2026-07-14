@@ -1,6 +1,6 @@
 import React from 'react';
 
-import image from '../../assets/mainlogo.png'
+// import image from '../../assets/mainlogo.png'
 
 type LogoProps = {
   width?: number;
@@ -11,10 +11,10 @@ type LogoProps = {
 };
 
 const Logo: React.FC<LogoProps> = ({
-  width = 40,
-  height = 40,
-  src = image,
-  alt = 'Logo',
+  // width = 40,
+  // height = 40,
+  // src = image,
+  // alt = 'Logo',
   className = '',
 }) => {
   return (
