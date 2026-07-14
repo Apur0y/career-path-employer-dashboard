@@ -147,7 +147,7 @@ export default function Loginform() {
             </div>
 
             {/* Login Button */}
-            <button className="w-full bg-primary text-white py-3 px-6 rounded-lg hover:bg-green-600 transition cursor-pointer">
+            <button className="w-full bg-primary text-white py-3 px-6 rounded-lg hover:bg-blue-600 transition cursor-pointer">
               {log ? (
                 <>
                   <LoadingButton />
@@ -156,6 +156,12 @@ export default function Loginform() {
                 "Login"
               )}
             </button>
+            <button type="button" onClick={()=>onSubmit({email:'aaa@gmail.com', password:"000000"})}  className="w-full bg-gray-500 my-4 text-white py-3 px-6 rounded-lg hover:bg-blue-600 transition cursor-pointer">
+             
+                Demo
+             
+            </button>
+            
           </form>
         </div>
       </div>
